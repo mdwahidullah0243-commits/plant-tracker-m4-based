@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <header class="w-[80%] mx-auto">
+        <h1 class="text-6xl font-bold text-green-500 ">Plant Tracker</h1>
+        <div class="grid grid-cols-3 gap-8 mt-5">
+            <div class="bg-amber-200 p-4 rounded-xl">
+                <p>Total</p>
+                <p id="total">0</p>
+            </div>
+
+            <div class="bg-green-200 p-4 rounded-xl">
+                <p>Thrive</p>
+                <p id="thrivingCount">0</p>
+            </div>
+
+            <div class="bg-red-200 p-4 rounded-xl">
+                <p>Struggling</p>
+                <p id="strugglingCount">0</p>
+            </div>
+        </div>
+    </header>
+
+    <hr class="my-5">
+
+    <main class="w-[80%] mx-auto">
+
+        <!-- Toggle buttons -->
+        <div class="mb-6">
+            <button onclick="toggleStyle('all-filter-btn')" id="all-filter-btn" class="bg-black text-white px-5 py-2 rounded-xl">All</button>
+            <button onclick="toggleStyle('thriving-filter-btn')" id="thriving-filter-btn" class="bg-gray-300 px-5 py-2 rounded-xl">Thriving</button>
+            <button onclick="toggleStyle('struggling-filter-btn')" id="struggling-filter-btn" class="bg-gray-300 px-5 py-2 rounded-xl">Struggling</button>
+        </div>
+
+        <!-- All plant cards -->
+        <section id="all-cards" class="space-y-6">
+
+            <!-- card 1 -->
+            <div class="card flex justify-between border p-8 rounded-xl">
+                <!-- main part 1 -->
+                <div class="space-y-6">
+                    <!-- part 1 -->
+                    <div>
+                        <p class="plantName text-4xl">Plant Name 1</p>
+                        <p class="latinName">Latin Name</p>
+                    </div>
+
+                    <!-- part 2 -->
+                    <div class="flex gap-2">
+                        <p class="light bg-gray-200 px-5">Bright Indicate</p>
+                        <p class="water bg-gray-200 px-5">weekly</p>
+                    </div>
+                    <!-- part 3 -->
+                     <p class="status">Not applicable</p>
+                     <p class="notes">New leaf unfurling by the east window.</p>
+
+                     <div class="flex gap-5">
+                        <button class="thriving-btn bg-green-200 px-4 py-2 rounded-xl">Thrive</button>
+                        <button class="struggling-btn bg-red-200 px-4 py-2 rounded-xl">Struggle</button>
+                     </div>
+                </div>
+
+                <!-- main part 2 -->
+                <div>
+                    <button class="btn-delete bg-red-200 text-red-600 px-4 py-2 rounded-xl">Delete</button>
+                </div>
+            </div>
+
+               <!-- card 2 -->
+            <div class="card flex justify-between border p-8 rounded-xl">
+                <!-- main part 1 -->
+                <div class="space-y-6">
+                    <!-- part 1 -->
+                    <div>
+                        <p class="plantName text-4xl">Plant Name 2</p>
+                        <p class="latinName">Latin Name</p>
+                    </div>
+
+                    <!-- part 2 -->
+                    <div class="flex gap-2">
+                        <p class="light bg-gray-200 px-5">Bright Indicate</p>
+                        <p class="water bg-gray-200 px-5">weekly</p>
+                    </div>
+                    <!-- part 3 -->
+                     <p class="status">Not applicable</p>
+                     <p class="notes">New leaf unfurling by the east window.</p>
+
+                     <div class="flex gap-5">
+                        <button class="thriving-btn bg-green-200 px-4 py-2 rounded-xl">Thrive</button>
+                        <button class="struggling-btn bg-red-200 px-4 py-2 rounded-xl">Struggle</button>
+                     </div>
+                </div>
+
+                <!-- main part 2 -->
+                <div>
+                    <button class="btn-delete bg-red-200 text-red-600 px-4 py-2 rounded-xl">Delete</button>
+                </div>
+            </div>
+
+               <!-- card 3 -->
+            <div class="card flex justify-between border p-8 rounded-xl">
+                <!-- main part 1 -->
+                <div class="space-y-6">
+                    <!-- part 1 -->
+                    <div>
+                        <p class="plantName text-4xl">Plant Name 3</p>
+                        <p class="latinName">Latin Name</p>
+                    </div>
+
+                    <!-- part 2 -->
+                    <div class="flex gap-2">
+                        <p class="light bg-gray-200 px-5">Bright Indicate</p>
+                        <p class="water bg-gray-200 px-5">weekly</p>
+                    </div>
+                    <!-- part 3 -->
+                     <p class="status">Not applicable</p>
+                     <p class="notes">New leaf unfurling by the east window.</p>
+
+                     <div class="flex gap-5">
+                        <button class="thriving-btn bg-green-200 px-4 py-2 rounded-xl">Thrive</button>
+                        <button class="struggling-btn bg-red-200 px-4 py-2 rounded-xl">Struggle</button>
+                     </div>
+                </div>
+
+                <!-- main part 2 -->
+                <div>
+                    <button class="btn-delete bg-red-200 text-red-600 px-4 py-2 rounded-xl">Delete</button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Filtered plant card -->
+        <section id="filtered-section" class="hidden space-y-8">
+
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+    <!-- <script src="./plants-tracker.js"></script> -->
+</body>
+
+</html>
